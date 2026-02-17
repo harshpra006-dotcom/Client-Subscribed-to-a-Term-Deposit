@@ -12,3 +12,12 @@ Target Variable Exploration: The response variable (y) is visualized to evaluate
 Correlation Analysis: Using NumPy and Pandas, a correlation matrix is computed and visualized to identify relationships among numerical features.
 
 Insights for Prediction: Key patterns and dependencies are highlighted to support predictive modeling, including Logistic Regression, for forecasting customer subscription behavior.
+## Tools Used
+-Python – Main programming language for analysis
+
+-NumPy – For numerical computations and array operations
+
+-Pandas – For data cleaning, manipulation, and exploratory data analysis
+
+-Matplotlib / Seaborn – For data visualization (charts, heatmaps, distributions)
+
